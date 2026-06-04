@@ -1,0 +1,62 @@
+# Dont Touch
+name: AdvancedHomes
+version: '1.0.0'
+main: com.advancedhomes.AdvancedHomes
+api-version: 1.20
+author: YourName
+description: Advanced homes plugin with GUI support
+
+commands:
+  sethome:
+    description: Set a home location
+    usage: /sethome <number> [name]
+    permission: advancedhomes.sethome.1
+  home:
+    description: Teleport to a home
+    usage: /home <number or name>
+    permission: advancedhomes.home
+  homes:
+    description: Open homes GUI
+    usage: /homes
+    permission: advancedhomes.homes
+  delhome:
+    description: Delete a home
+    usage: /delhome <home name/number> [player]
+    permission: advancedhomes.delhome
+    aliases: [deletehome, removehome]
+  advancedhomes:
+    description: Main plugin command
+    usage: /advancedhomes [reload]
+    aliases: [ahomes]
+
+permissions:
+  advancedhomes.sethome.1:
+    description: Allows setting home 1
+    default: true
+  advancedhomes.sethome.2:
+    description: Allows setting home 2
+    default: op
+  advancedhomes.sethome.3:
+    description: Allows setting home 3
+    default: op
+  advancedhomes.sethome.4:
+    description: Allows setting home 4
+    default: op
+  advancedhomes.sethome.5:
+    description: Allows setting home 5
+    default: op
+  advancedhomes.home:
+    description: Allows teleporting to homes
+    default: true
+  advancedhomes.homes:
+    description: Allows opening homes GUI
+    default: true
+  advancedhomes.delhome:
+    description: Allows deleting own homes
+    default: true
+  advancedhomes.delhome.others:
+    description: Allows deleting other players' homes
+    default: op
+  advancedhomes.reload:
+    description: Allows reloading the plugin configuration
+    default: op

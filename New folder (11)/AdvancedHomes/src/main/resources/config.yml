@@ -1,0 +1,40 @@
+# AdvancedHomes Configuration File
+
+# Maximum number of homes a player can have
+max-homes: 5
+
+# Teleport settings
+teleport:
+  # Enable teleport delay (in seconds)
+  enabled: true
+  # Delay in seconds before teleporting
+  delay: 3
+  # Cancel teleport if player takes damage
+  cancel-on-damage: true
+
+# GUI Settings
+gui:
+  # Title of the GUI (use {username} for player name)
+  player-head-name: '&7{username}''s Homes'
+  # Material for set homes
+  home-set-material: GREEN_STAINED_GLASS
+  # Material for unset homes
+  home-unset-material: RED_STAINED_GLASS
+  # Home item display name (use {homename} for home name)
+  home-display-name: '&7{homename}'
+
+# Messages
+messages:
+  home-set: '&aHome &e{homename} &ahas been set!'
+  home-deleted: '&cHome &e{homename} &chas been deleted!'
+  home-deleted-admin: '&cDeleted home &e{homename} &cfor player &e{player}&c!'
+  home-deleted-by-admin: '&cYour home &e{homename} &cwas deleted by an admin!'
+  home-not-found: '&cHome not found!'
+  no-permission: '&cYou don''t have permission to use this command!'
+  teleporting: '&aTeleporting to &e{homename} &ain &e{delay} &aseconds...'
+  teleport-cancelled: '&cTeleport cancelled!'
+  teleport-success: '&aTeleported to &e{homename}&a!'
+  already-teleporting: '&cYou are already teleporting!'
+  confirm-delete: '&cAre you sure you want to delete &e{homename}&c?'
+  max-homes-reached: '&cYou have reached the maximum number of homes!'
+  config-reloaded: '&aConfiguration reloaded successfully!'
